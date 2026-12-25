@@ -6,7 +6,7 @@ TEXT = "Your call and the missing packets are behind the sofa. I'm not moving th
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output")
 
 
 def main() -> None:
